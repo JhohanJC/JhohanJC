@@ -14,9 +14,7 @@
   &nbsp;·&nbsp;
   <a href="https://www.credly.com/users/jhohan.jc">Credly</a>
   &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/jhohanjc/">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="https://orcid.org/0000-0002-3928-3816">ORCID</a>
+  <a href="https://ctivitae.concytec.gob.pe/appDirectorioCTI/VerDatosInvestigador.do?id_investigador=175487">CTI Vitae</a>
 </p>
 
 ---
