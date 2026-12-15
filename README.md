@@ -1,7 +1,7 @@
 <h1 align="center">Jhohan Jancco Chara</h1>
 
 <h3 align="center">
-  Intelligent Control & Mechatronic Systems Engineer | Electronic Engineer
+  Intelligent Control & Reinforcement Learning Specialist | Electronic Engineer
 </h3>
 
 <p align="center">
