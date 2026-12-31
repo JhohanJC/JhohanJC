@@ -1,11 +1,11 @@
 <h1 align="center">Jhohan Jancco Chara</h1>
 
 <h3 align="center">
-  Electronics Engineer | Intelligent Control & Reinforcement Learning Specialist
+  Electronics Engineer | Reinforcement Learning Specialist
 </h3>
 
 <p align="center">
-  Intelligent Control · Reinforcement Learning · Robotics · Autonomous Systems · Sim-to-Real Transfer
+  Reinforcement Learning · Deep Reinforcement Learning · Safe and Robust RL · Optimal Decision-Making
 </p>
 
 <p align="center">
@@ -21,17 +21,18 @@
 ## Technical Focus & Application Areas
 
 **Core Technical Areas**
-- Advanced and Intelligent Control
-- Learning-Based Control and Reinforcement Learning
+- Reinforcement Learning (RL)
+- Deep Reinforcement Learning (Deep RL)
+- Safe and Robust Reinforcement Learning
 
 **Application Domains**
-- Robotics and Autonomous Systems
-- Intelligent Industrial Automation
-- Cyber-Physical Systems
+- Industrial Cybersecurity (ICS/OT)
+- Embedded Systems Security
+- Cyber-Physical Systems Security
 
 **Engineering Methods & Deployment**
-- Modeling and Simulation
-- Sim-to-Real Transfer
+- Mathematical Modeling and Simulation
+- RL Algorithm Implementation and Evaluation
 - Experimental Validation and Real-World Deployment
 
 ---
@@ -67,7 +68,6 @@
 
 <p align="center">
   <em>
-    Developing intelligent and autonomous systems through advanced control,
-    reinforcement learning, and robotics.
+    Specializing in Reinforcement Learning, with an emphasis on mathematical modeling and simulation.
   </em>
 </p>
