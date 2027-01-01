@@ -28,7 +28,7 @@
 **Application Domains**
 - Industrial Cybersecurity (ICS/OT)
 - Control Systems 
-- Cyber-Physical System
+- Cyber-Physical Systems
 
 ---
 
