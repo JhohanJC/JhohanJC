@@ -26,9 +26,9 @@
 - Safe and Robust Reinforcement Learning
 
 **Application Domains**
-- Industrial Cybersecurity (ICS/OT)
 - Control Systems 
 - Cyber-Physical Systems
+- Industrial Cybersecurity (ICS/OT)
 
 ---
 
