@@ -20,20 +20,15 @@
 
 ## Technical Focus & Application Areas
 
-**Core Technical Areas**
-- Reinforcement Learning (RL)
-- Deep Reinforcement Learning (Deep RL)
+**Core Discipline**
+- Reinforcement Learning 
+- Deep Reinforcement Learning 
 - Safe and Robust Reinforcement Learning
 
 **Application Domains**
 - Industrial Cybersecurity (ICS/OT)
-- Embedded Systems Security
-- Cyber-Physical Systems Security
-
-**Engineering Methods & Deployment**
-- Mathematical Modeling and Simulation
-- RL Algorithm Implementation and Evaluation
-- Experimental Validation and Real-World Deployment
+- Control Systems 
+- Cyber-Physical System
 
 ---
 
